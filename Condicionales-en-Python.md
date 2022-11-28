@@ -13,5 +13,5 @@ Existen diferentes tipos de condicionales, cada uno tiene una utilidad y funcion
 
 **Condiciona if..else:** Cuando la expresión if se evalúa como True, entonces ejecuta el código que le sigue. Pero si se evalúa como False, entonces ejecuta el código que sigue después de la sentencia else.
 
-
+**Condicionales anidados representado por elif:** Si la primera condición es verdadera, realiza esto, si no, realiza esto otro, **ahora le indicamos al programa**, Si esto no es verdadero, intenta esto otro, y si todas las condiciones fallan en ser verdaderas, entonces haz esto.
 
