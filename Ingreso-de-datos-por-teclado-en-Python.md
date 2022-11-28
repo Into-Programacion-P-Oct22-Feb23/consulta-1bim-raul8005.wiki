@@ -1,4 +1,4 @@
-                                   Ingreso de datos por teclado en Python
+                                     INGRESO DE DATOS POR TECLADO EN PYTHON
 **Nombre:** Raul Medina
 
 
